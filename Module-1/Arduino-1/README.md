@@ -36,4 +36,4 @@ J'ai également découvert comment mesurer le temps de réaction du joueur et ut
 
 
 ## Documentation visuelle
-Voici le fichier Arduino (.ino) contenant l'ensemble de mon code:
+Mon fichier Arduino (.ino) contenant l'ensemble de mon code est disponible dans le fichier jeu_de_reflexe.ino, situé dans le même dossier que ce README.
