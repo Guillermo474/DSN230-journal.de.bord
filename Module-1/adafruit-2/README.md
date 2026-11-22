@@ -22,7 +22,7 @@ On peut dire que, le principal défi de ce projet était de comprendre comment u
 ## Documentation visuelle
 Voici une représentation des blocs utilisés dans MakeCode avec les différents étapes:
 
-![code du détecteur de mouvement](detecteur-de-mouvement-makecode)
+![code du détecteur de mouvement](detecteur-de-mouvement-makecode.png)
 
 
 
