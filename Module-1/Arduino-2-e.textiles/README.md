@@ -25,3 +25,9 @@ Contrairement à mon premier projet Arduino, je n'ai malheureusement pas pu pour
 Je conserve quelques photographies. Elles permettent de montrer les premiers essais avec les tissus et les réactions lumineuses du Circuit Playground.
 
 Je vous mets également une image de référence du narutomaki qui m'a servi d'inspiration pour imaginer la forme du chemin textile principal, même si de mon côté je l'ai très mal fait, faut que je m'améliore en couture.
+
+![Première photographie](IMG_9785.jpg)
+
+![Deuxième photographie](IMG_9786.jpg)
+
+![Inspiration narutomaki](Narutomaki-scaled.jpg)
