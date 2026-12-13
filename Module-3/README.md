@@ -33,7 +33,10 @@ Nous avons aussi commencé à réfléchir au logigramme et aux différentes comp
 
 Vers la fin de cette semaine, j'ai commencé à découper du carton afin de réaliser une première petite maquette miniature. Mon objectif était de mieux visualiser notre idée en trois dimensions et de voir à quoi pourrait ressembler l'environnement. Je n'ai malheureusement pas terminé cette maquette et je l'ai finalement perdue par la suite. Elle représentait donc seulement un premier essai pour explorer visuellement notre concept.
 
-![Croquis initial du paysage](croquis-paysage-initial.jpg)
+![photo notre coin d'exposition](mesures-de-exposition.jpg)
+![photo de la plateforme](mesures-plateforme.jpg)
+[Voir la vidéo de la première maquette](video-maquette-carton.mp4)
+![Croquis arrière-plan](Background-plus-court.jpg)
 
 
 ## Semaine 3 — Choix des matériaux et fabrication de la maquette en carton
@@ -46,22 +49,14 @@ J'ai ensuite commencé à fabriquer une maquette en carton à taille réelle. J'
 
 Pendant cette étape, j'ai remarqué qu'il faudrait prévoir un accès à l'intérieur de la maquette pour pouvoir installer les circuits électroniques et les différents composants. J'ai donc proposé de créer une petite porte sur le côté de la structure rectangulaire. Cette ouverture devait pouvoir s'ouvrir et se refermer afin de faciliter l'installation du système tout en le gardant caché lorsque le projet serait présenté.
 
-J'ai aussi proposé de réduire la hauteur de l'arrière-plan. Au départ, nous pensions le faire assez grand, mais je trouvais qu'un arrière-plan plus petit permettrait à l'arbre de ressortir davantage. Ses branches et ses feuilles pourraient même dépasser derrière celui-ci, ce qui donnerait encore plus de profondeur au paysage et l'effet 4D.
-
-J'ai réalisé quelques dessins pour expliquer ces changements et je les ai partagés avec mon équipe. Les autres ont trouvé ces propositions intéressantes.
+J'ai aussi proposé de réduire la hauteur de l'arrière-plan. Au départ, nous pensions le faire assez grand, mais je trouvais qu'un arrière-plan plus petit permettrait à l'arbre de ressortir davantage. Ses branches et ses feuilles pourraient même dépasser derrière celui-ci, ce qui donnerait encore plus de profondeur au paysage et l'effet 4D. J'ai réalisé un dessin pour expliquer ces changements.
 
 Nous avons également commencé à réfléchir à l'endroit où notre projet pourrait être installé dans la salle d'exposition. Avec une collègue, je suis allé prendre des mesures de l'espace que nous pensions utiliser. Nous avons aussi mesuré une plateforme sur laquelle nous voulions placer une petite table, puis notre maquette par-dessus.
 
 L'objectif était de surélever notre installation afin que les visiteurs puissent regarder à l'intérieur sans avoir à trop se pencher ou à courber le dos. Nous avions donc commencé à réfléchir aux dimensions nécessaires pour que l'ensemble soit confortable à observer.
 
-**Ce que j'ai retenu :** Cette semaine m'a permis de mieux comprendre l'importance de construire une maquette à une échelle réaliste avant de passer à la fabrication finale. J'ai aussi réalisé qu'il fallait penser non seulement à l'apparence du projet, mais également à l'accès aux composants électroniques et à la manière dont toute la structure serait installée.
+![Croquis initial du paysage](mesures-de-exposition.jpg)
 
-**Documentation :**
-- Photos de la maquette en carton à taille réelle.
-- Dessins de la porte latérale.
-- Croquis montrant la réduction de l'arrière-plan.
-- Photos des matériaux achetés.
-- Photos des mesures prises dans la salle d'exposition.
 
 ## Semaine 4 — Ajustements de la maquette et réflexion sur l'installation
 
