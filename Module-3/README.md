@@ -54,7 +54,8 @@ L'objectif était de surélever notre installation afin que les visiteurs puisse
 
 ![photo notre coin d'exposition](mesures-de-exposition.jpg)
 ![photo de la plateforme](mesures-plateforme.jpg)
-[Voir la vidéo de la première maquette](video-maquette-carton.mp4)
+<img width="555" height="40" alt="image" src="https://github.com/user-attachments/assets/video-maquette-carton" />
+
 ![Croquis arrière-plan](Background-plus-court.jpg)
 
 
