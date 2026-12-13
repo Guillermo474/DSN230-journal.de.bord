@@ -33,10 +33,7 @@ Nous avons aussi commencé à réfléchir au logigramme et aux différentes comp
 
 Vers la fin de cette semaine, j'ai commencé à découper du carton afin de réaliser une première petite maquette miniature. Mon objectif était de mieux visualiser notre idée en trois dimensions et de voir à quoi pourrait ressembler l'environnement. Je n'ai malheureusement pas terminé cette maquette et je l'ai finalement perdue par la suite. Elle représentait donc seulement un premier essai pour explorer visuellement notre concept.
 
-![photo notre coin d'exposition](mesures-de-exposition.jpg)
-![photo de la plateforme](mesures-plateforme.jpg)
-[Voir la vidéo de la première maquette](video-maquette-carton.mp4)
-![Croquis arrière-plan](Background-plus-court.jpg)
+![Croquis initial du paysage](croquis-paysage-initial.jpg)
 
 
 ## Semaine 3 — Choix des matériaux et fabrication de la maquette en carton
@@ -55,7 +52,10 @@ Nous avons également commencé à réfléchir à l'endroit où notre projet pou
 
 L'objectif était de surélever notre installation afin que les visiteurs puissent regarder à l'intérieur sans avoir à trop se pencher ou à courber le dos. Nous avions donc commencé à réfléchir aux dimensions nécessaires pour que l'ensemble soit confortable à observer.
 
-![Croquis initial du paysage](mesures-de-exposition.jpg)
+![photo notre coin d'exposition](mesures-de-exposition.jpg)
+![photo de la plateforme](mesures-plateforme.jpg)
+[Voir la vidéo de la première maquette](video-maquette-carton.mp4)
+![Croquis arrière-plan](Background-plus-court.jpg)
 
 
 ## Semaine 4 — Ajustements de la maquette et réflexion sur l'installation
