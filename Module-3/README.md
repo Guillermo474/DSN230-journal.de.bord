@@ -64,18 +64,11 @@ Durant cette semaine, j'ai apporté la maquette en carton afin que nous puission
 
 Nous avons finalement réalisé que l'idée de la petite porte latérale n'était pas la meilleure solution. Il n'était pas toujours facile de voir correctement l'intérieur de la maquette ou de placer les composants à cet endroit.
 
-Nous avons donc décidé ensemble de modifier notre approche et de remplacer la porte latérale par un couvercle amovible. L'idée était de pouvoir soulever toute la partie supérieure, avec le paysage, pour accéder plus facilement à l'intérieur et installer les composants. Nous pensions que cette solution serait beaucoup plus pratique pour travailler sur le système.
+On a donc décidé ensemble de modifier notre approche et de remplacer la porte latérale par un couvercle amovible. L'idée était de pouvoir soulever toute la partie supérieure, avec le paysage, pour accéder plus facilement à l'intérieur et installer les composants.
+On a aussi laisser tomber l'idée de l'arrière-plan, car il risquait de compliquer l'organisation de la structure avec le nouveau système de couvercle, de plus que si on rajoutais une couverture pour couvrir la maquette, ce dernier ne sera pas trop visible.
 
-Nous avons également décidé de laisser tomber l'idée de l'arrière-plan, car il risquait de compliquer l'organisation de la structure avec le nouveau système de couvercle, de plus que si on rajoutais une couverture pour couvrir la maquette, ce dernier ne sera pas trop visible.
+J'ai continué à travailler sur la maquette en carton, notamment en essayant de visualiser à quoi pourrait ressembler le couvercle et comment il pourrait être intégré à la structure.
 
-Pendant cette période, mon équipe a également commencé à travailler davantage sur le logigramme du projet. De mon côté, j'ai continué à travailler sur la maquette en carton, notamment en essayant de visualiser à quoi pourrait ressembler le couvercle et comment il pourrait être intégré à la structure.
-
-**Ce que j'ai retenu :** J'ai appris qu'une idée qui semble intéressante sur papier ne fonctionne pas nécessairement aussi bien lorsqu'on commence à construire le prototype. Il faut parfois revoir ses choix et trouver une solution plus pratique. Dans notre cas, le couvercle nous semblait beaucoup plus adapté que l'ouverture latérale.
-
-**Documentation :**
-- Photos de la maquette avec l'ouverture latérale.
-- Croquis du nouveau système de couvercle.
-- Photos des essais de placement des composants.
 
 ## Semaine 5 — Préparation de la présentation et développement du projet
 
@@ -87,17 +80,6 @@ J'ai aussi proposé d'ajouter une ambiance sonore à notre maquette en utilisant
 
 J'ai commencé à essayer quelques codes pour voir comment produire cette ambiance avec le Circuit Playground Express. Cependant, je n'ai pas pu poursuivre cette partie aussi longtemps que je l'aurais souhaité, car j'étais occupé avec plusieurs autres projets et travaux.
 
-Nous sommes également retournés chercher quelques matériaux au Dollarama. En parallèle, j'ai commencé à m'occuper de la fabrication de la structure finale en MDF. Avec une collègue, je suis allé voir le technicien pour prendre les mesures exactes que nous allions utiliser pour la découpe laser.
-
-Après avoir obtenu les bonnes dimensions, nous sommes retournés voir une autre collègue de l'équipe afin qu'elle puisse préparer le fichier sur Illustrator. Ce fichier allait ensuite être utilisé par le technicien pour découper les différentes pièces de notre maquette en MDF avec la découpe laser.
-
-**Ce que j'ai retenu :** Cette semaine m'a permis de mieux comprendre les étapes nécessaires pour passer d'une maquette en carton à une structure plus solide en MDF. J'ai aussi commencé à réfléchir à l'ambiance sonore comme un élément supplémentaire de l'expérience proposée aux visiteurs.
-
-**Documentation :**
-- Capture de la présentation de l'équipe.
-- Notes ou essais de code pour l'ambiance sonore.
-- Photos des mesures prises pour la découpe laser.
-- Croquis ou dimensions de la structure en MDF.
 
 ## Semaine 6 — Préparation de la présentation orale
 
@@ -107,29 +89,21 @@ Nous avons également organisé une réunion à distance sur Teams afin de prati
 
 De mon côté, j'ai notamment essayé d'aider à répartir les tâches de présentation afin que chacun puisse avoir une partie qui lui convient et avec laquelle il était à l'aise. Nous avons ensuite pratiqué ensemble pour mieux coordonner nos interventions et nous assurer que les différentes parties s'enchaînaient correctement.
 
-**Ce que j'ai retenu :** J'ai compris l'importance de bien organiser le travail d'équipe, même pour une présentation. Il fallait s'assurer que chaque personne puisse expliquer sa partie tout en gardant une présentation cohérente dans son ensemble.
+![photo de l'arbre pour présentation](arbre-prototype.jpg)
 
-**Documentation :**
-- Capture d'écran de notre réunion Teams, si disponible.
-- Diapositives utilisées pour la présentation.
 
 ## Étape suivante — Fabrication et peinture de la maquette en MDF
 
+Ensuite, j'ai commencé à m'occuper de la fabrication de la structure finale en MDF. Avec une collègue, je suis allé voir le technicien pour prendre les mesures exactes que nous allions utiliser pour la découpe laser.
+
+Après avoir obtenu les bonnes dimensions, nous sommes retournés voir une autre collègue de l'équipe afin qu'elle puisse préparer le fichier sur Illustrator. Ce fichier allait ensuite être utilisé par le technicien pour découper les différentes pièces de notre maquette en MDF avec la découpe laser.
+
 Après avoir reçu les pièces découpées en MDF, nous avons commencé à travailler sur l'apparence finale de notre maquette. Avec mon équipe, nous avons décidé de peindre toute la structure en noir.
 
-L'idée était de créer un environnement sombre autour du paysage, afin que les principales sources de lumière proviennent des composants électroniques intégrés à la maquette. Nous voulions notamment utiliser un Circuit Playground Express pour éclairer la partie située sous l'arbre, un autre pour illuminer le vaisseau et un troisième pour produire l'ambiance sonore. Les servomoteurs devaient permettre de faire bouger l'arbre et le vaisseau.
+L'idée était de créer un environnement sombre autour du paysage, afin que les principales sources de lumière proviennent des composants électroniques intégrés à la maquette. Nous voulions notamment utiliser un Circuit Playground Express pour éclairer la partie située sous l'arbre, un autre pour illuminer le ruisseau et un troisième pour produire l'ambiance sonore. Les servomoteurs devaient permettre de faire bouger l'arbre et le ruisseau.
 
-De mon côté, j'ai participé à la peinture de la maquette en MDF avec mon équipe. J'ai aussi repris mon ancienne maquette en carton pour faire différents essais de placement. J'ai réalisé quelques croquis et des ouvertures sur celle-ci afin de mieux visualiser où nous pourrions installer les Circuit Playground Express et les servomoteurs, notamment ceux qui permettraient de faire bouger l'arbre et le vaisseau.
+De mon côté, j'ai participé à la peinture de la maquette en MDF avec mon équipe. J'ai aussi repris mon ancienne maquette en carton pour faire différents essais de placement. J'ai réalisé quelques croquis et des ouvertures sur celle-ci afin de mieux visualiser où nous pourrions installer les Circuit Playground Express et les servomoteurs, notamment ceux qui permettraient de faire bouger l'arbre et le ruisseau.
 
-J'ai proposé différentes positions pour les composants afin de trouver une disposition qui pourrait fonctionner sans trop encombrer l'intérieur de la maquette.
-
-**Ce que j'ai retenu :** J'ai compris qu'il était utile de conserver une ancienne maquette pour faire des essais, même lorsque la structure finale est déjà fabriquée. Cela permet de tester différentes dispositions sans risquer d'endommager le prototype final.
-
-**Documentation :**
-- Photos des pièces en MDF après la découpe laser.
-- Photos de la maquette pendant et après la peinture noire.
-- Photos des essais de placement des composants.
-- Croquis réalisés sur l'ancienne maquette en carton.
 
 ## Étapes suivantes — Conception et fabrication de la structure de couverture
 
