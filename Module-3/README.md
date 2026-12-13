@@ -33,7 +33,7 @@ Nous avons aussi commencé à réfléchir au logigramme et aux différentes comp
 
 Vers la fin de cette semaine, j'ai commencé à découper du carton afin de réaliser une première petite maquette miniature. Mon objectif était de mieux visualiser notre idée en trois dimensions et de voir à quoi pourrait ressembler l'environnement. Je n'ai malheureusement pas terminé cette maquette et je l'ai finalement perdue par la suite. Elle représentait donc seulement un premier essai pour explorer visuellement notre concept.
 
-![Croquis initial du paysage](croquis-paysage-initial)
+![Croquis initial du paysage](croquis-paysage-initial.jpg)
 
 
 ## Semaine 3 — Choix des matériaux et fabrication de la maquette en carton
