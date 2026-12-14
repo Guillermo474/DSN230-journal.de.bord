@@ -102,7 +102,10 @@ Après avoir reçu les pièces découpées en MDF, nous avons commencé à trava
 
 L'idée était de créer un environnement sombre autour du paysage, afin que les principales sources de lumière proviennent des composants électroniques intégrés à la maquette. Nous voulions notamment utiliser un Circuit Playground Express pour éclairer la partie située sous l'arbre, un autre pour illuminer le ruisseau et un troisième pour produire l'ambiance sonore. Les servomoteurs devaient permettre de faire bouger l'arbre et le ruisseau.
 
-De mon côté, j'ai participé à la peinture de la maquette en MDF avec mon équipe. J'ai aussi repris mon ancienne maquette en carton pour faire différents essais de placement. J'ai réalisé quelques croquis et des ouvertures sur celle-ci afin de mieux visualiser où nous pourrions installer les Circuit Playground Express et les servomoteurs, notamment ceux qui permettraient de faire bouger l'arbre et le ruisseau.
+De mon côté, j'ai participé à la peinture de la maquette en MDF avec mon équipe. J'ai aussi repris mon ancienne maquette en carton pour faire différents essais de placement. On a réalisé quelques croquis et des ouvertures sur celle-ci afin de mieux visualiser où nous pourrions installer les Circuit Playground et les servomoteurs, notamment ceux qui permettraient de faire bouger l'arbre et le ruisseau.
+
+![photo de la maquette-mdf](MDF-maqutte.jpg)
+![photo brouillon maquette carton](brouillon-maquette-carton.jpg)
 
 
 ## Étapes suivantes — Conception et fabrication de la structure de couverture
@@ -121,7 +124,7 @@ Une partie importante de mon travail a ensuite été de réfléchir aux dimensio
 
 Cependant, je trouvais que si nous conservions les mêmes dimensions pour le plafond du squelette, le rideau risquait d'être trop proche de la maquette. La personne qui allait passer la tête sous la couverture pourrait alors se retrouver trop près du paysage et ne pas avoir suffisamment de recul pour bien observer l'ensemble.
 
-J'ai donc proposé à mon équipe de garder la base à environ 45 cm, mais d'agrandir la partie supérieure du squelette jusqu'à environ 60 cm. Cela permettait de donner davantage de largeur au plafond et de faire tomber la couverture à une distance plus confortable de la maquette.
+J'ai donc proposé à mon équipe de garder la base à environ 45 cm, mais d'agrandir un côté de la partie supérieure du squelette jusqu'à environ 60 cm. Cela permettait de donner davantage de largeur au plafond et de faire tomber la couverture à une distance plus confortable de la maquette.
 
 J'ai réalisé des croquis pour expliquer mes idées et les problèmes que j'avais remarqués avec les premières dimensions. Je les ai ensuite partagés avec mon équipe afin que nous puissions nous entendre sur la meilleure solution.
 
@@ -129,39 +132,21 @@ Pour la couverture, je suis allé chercher différentes possibilités chez moi. 
 
 J'ai ensuite commencé à tester la couverture directement sur la structure pour voir à quoi l'ensemble pouvait ressembler. J'ai même filmé quelques essais afin de mieux visualiser le résultat et de montrer à mon équipe l'apparence de l'installation.
 
-Lorsque j'ai placé la maquette sur le squelette pour vérifier sa stabilité, j'ai remarqué que la structure n'était pas suffisamment solide à certains endroits. Le poids de la couverture faisait légèrement courber le plafond. J'ai donc ajouté des renforts en carton sur les côtés afin de mieux maintenir le haut de la structure et d'éviter que le poids de la couverture ne fasse trop courber ou écraser le plafond.
+![photo de la base pour la cloche](base-cloche.jpg)
+![photo](mesures-base-squelette-45.jpg)
+![photo](mesures-base-squelette-60.jpg)
+![photo](croquis-dimensions-squelette.jpg)
+[Voir la video](test-quelette-couverture.mp4)
+![photo](photo-squelette.jpg)
 
-J'ai également utilisé une corde fixée avec du ruban adhésif pour aider à maintenir le plafond et à limiter sa déformation. Ces ajustements étaient importants pour que la couverture puisse rester en place sans toucher directement la maquette ou compromettre l'installation.
-
-**Ce que j'ai retenu :** Cette étape m'a permis de mieux comprendre l'importance de la stabilité et des proportions lorsqu'on construit une structure physique. J'ai aussi appris qu'il faut parfois modifier plusieurs fois une conception avant d'obtenir un résultat qui fonctionne correctement. Les essais avec la couverture m'ont notamment permis de remarquer des problèmes que je n'aurais pas nécessairement anticipés seulement avec des dessins.
-
-**Documentation :**
-- Photo de la première idée de cloche.
-- Croquis des dimensions de la structure.
-- Photos des étapes de découpe et d'assemblage du squelette.
-- Vidéo montrant les essais avec les différentes couvertures.
-- Photos des renforts ajoutés pour améliorer la stabilité.
-
-## Dernières préparations — Installation de l'exposition
-
-Pendant les dernières étapes du projet, nous avons également dû revoir l'emplacement prévu pour notre installation. Au départ, nous avions choisi un coin de la salle d'exposition et commencé à prendre des mesures pour organiser notre espace. Cependant, une autre équipe avait finalement davantage besoin de cet emplacement pour son propre projet. Nous avons donc dû nous adapter et choisir un nouvel endroit dans la salle.
-
-De mon côté, j'ai continué à travailler sur le squelette et à vérifier que ses dimensions convenaient à la maquette et à la couverture. J'ai aussi terminé les derniers ajustements de la structure et préparé le matériel nécessaire pour l'installation.
-
-Vers la fin du projet, notre équipe a également préparé le cartel qui allait accompagner notre exposition. Il présentait le nom du projet, son intention, l'expérience proposée aux visiteurs ainsi que la répartition des rôles entre les membres de l'équipe. Cela permettait notamment de préciser ma contribution, qui concernait la création de la maquette, la découpe laser et la programmation.
-
-**Ce que j'ai retenu :** J'ai compris qu'il fallait aussi être capable de s'adapter aux contraintes de l'espace d'exposition. Même lorsque l'on commence à organiser une installation, certains éléments peuvent changer et il faut trouver des solutions pour que le projet puisse quand même être présenté correctement.
-
-**Documentation :**
-- Photos du nouvel emplacement choisi.
-- Photo du cartel final.
-- Photos de la structure terminée avant l'installation.
 
 ## Jour de l'exposition — Installation et présentation du projet
 
-Lors de la dernière journée, j'ai terminé les derniers ajustements de la structure en carton, notamment la peinture noire et l'installation de la couverture.
+Lors de la dernière journée, j'ai placé la maquette sur le squelette pour vérifier sa stabilité, j'ai remarqué que la structure n'était pas suffisamment solide à certains endroits. Le poids de la couverture faisait légèrement courber le plafond. J'ai donc ajouté des renforts en carton sur les côtés afin de mieux maintenir le haut de la structure et d'éviter que le poids de la couverture ne fasse trop courber ou écraser le plafond.
 
-Je me suis ensuite rendu dans la salle d'exposition avec notre matériel afin de préparer l'installation de notre projet. J'ai utilisé la petite table qu'une collègue nous avait fournie pour y placer notre maquette et installer l'ensemble de la structure avec la couverture.
+J'ai également utilisé une corde fixée avec du ruban adhésif pour aider à maintenir le plafond et à limiter sa déformation. Ces ajustements étaient importants pour que la couverture puisse rester en place sans toucher directement la maquette ou compromettre l'installation. 
+
+Puis, je me suis ensuite rendu dans la salle d'exposition avec notre matériel afin de préparer l'installation de notre projet. J'ai utilisé la petite table qu'une collègue nous avait fournie pour y placer notre maquette et installer l'ensemble de la structure avec la couverture.
 
 Nous avons ainsi pu mettre en place l'environnement que nous avions imaginé durant les semaines précédentes. Les visiteurs pouvaient ouvrir le rideau et passer la tête à l'intérieur pour découvrir le paysage miniature, avec ses fleurs, son arbre, son ruisseau et les différents éléments lumineux et mobiles.
 
@@ -169,24 +154,6 @@ Pendant l'exposition, je suis resté disponible pour expliquer le projet aux vis
 
 À la fin de l'exposition, comme certains membres de l'équipe devaient partir pour d'autres obligations, je me suis également occupé de ranger la maquette et de la placer dans un local de classe pour la conserver après la présentation.
 
-**Ce que j'ai retenu :** Cette dernière étape m'a permis de voir le résultat de tout le travail réalisé durant le projet. J'ai aussi compris que le travail ne se termine pas simplement lorsque le prototype est construit. Il faut également penser à son installation, à la manière dont les visiteurs vont l'utiliser et à la façon de présenter clairement son intention.
+![photo](corde-ajustement-quelette.jpg)
+![photo](photo-projet-final.jpg)
 
----
-
-## Bilan personnel du projet
-
-Dans l'ensemble, ce projet m'a permis de participer à plusieurs étapes de conception et de fabrication, depuis les premières idées jusqu'à l'installation finale.
-
-Ma contribution a surtout porté sur le développement du concept artistique, la réalisation des croquis et des maquettes en carton, les propositions concernant la forme du paysage, la réflexion sur l'accès aux composants électroniques, ainsi que la fabrication de la structure qui allait supporter la couverture.
-
-J'ai aussi participé à la préparation de la découpe laser en travaillant sur les dimensions de notre maquette avec le technicien et en réfléchissant à l'organisation des différentes pièces. J'ai également proposé d'intégrer une ambiance sonore avec mon Circuit Playground Express et commencé à faire quelques essais de code pour cette partie.
-
-Ce que j'ai trouvé particulièrement intéressant, c'est de voir comment une idée qui était au départ assez abstraite a progressivement pris forme grâce aux croquis, aux maquettes et aux différents essais. Nous avons dû modifier certaines idées en cours de route, comme l'arrière-plan, la porte latérale ou encore la structure en forme de cloche, afin de trouver des solutions plus adaptées à notre projet et au temps dont nous disposions.
-
-J'ai aussi réalisé que la fabrication d'une maquette demande beaucoup plus de réflexion que simplement découper et assembler des morceaux de carton ou de MDF. Il faut penser aux dimensions, à la stabilité, à l'accès aux composants, à l'emplacement des éléments et à la manière dont les visiteurs vont découvrir le résultat.
-
-Un autre apprentissage important pour moi a été de comprendre qu'un premier essai ne donne pas toujours le résultat attendu. Par exemple, j'avais pensé à une ouverture latérale pour accéder à l'intérieur de la maquette, mais nous avons finalement préféré un couvercle amovible. De la même façon, la structure en forme de cloche a été remplacée par un squelette en carton plus simple à fabriquer. J'ai également dû ajuster les dimensions de ce squelette et ajouter des renforts lorsque j'ai remarqué que le poids de la couverture faisait courber le plafond.
-
-Finalement, je trouve que ce projet m'a permis de mieux comprendre l'importance du prototypage et des ajustements dans un processus de conception. Il m'a aussi donné l'occasion de contribuer concrètement à un projet d'équipe, autant sur le plan créatif que sur le plan de la fabrication et de l'installation.
-
-Je retiens surtout que les idées évoluent beaucoup lorsqu'on commence à les construire réellement. Les croquis permettent de commencer à imaginer le résultat, mais ce sont les essais, les problèmes rencontrés et les modifications qui permettent progressivement d'arriver à une solution qui fonctionne.
